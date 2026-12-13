@@ -34,3 +34,13 @@ I am interested in programming, artificial intelligence, and web development. I 
 
 ## Internship
 This portfolio website is developed as part of the **Future Interns Full Stack Web Development Internship – Task 1**.
+## Portfolio Preview
+
+### Home Page
+![Portfolio Home](portfolio-preview.png)
+
+### About and Skills
+![About and Skills](about-skills-preview.png)
+
+## Live Website
+[Visit My Portfolio](https://dhaneswaridwarampudi-hash.github.io/FUTURE_FS_01/)
